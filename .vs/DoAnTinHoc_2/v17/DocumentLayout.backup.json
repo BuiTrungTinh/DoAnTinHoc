@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\chitietdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:chitietdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|c:\\users\\tinh\\desktop\\bom nguyen tu\\doantinhoc\\doantinhoc_2\\qllop_khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:qllop_khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|c:\\users\\tinh\\desktop\\bom nguyen tu\\doantinhoc\\doantinhoc_2\\qllop_khoahoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:qllop_khoahoc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\qlphieudangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:qlphieudangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\qllop_khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:qllop_khoahoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\truycapdulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:truycapdulieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\phieudangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:phieudangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\xulyhocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:xulyhocvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\qlphieuthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:qlphieuthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7716EE2-5994-47C9-9A69-8206AA7C3C2A}|DoAnTinHoc_2.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:31:22.632Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QLLop_KhoaHoc.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLLop_KhoaHoc.Designer.cs",
+              "RelativeDocumentMoniker": "QLLop_KhoaHoc.Designer.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLLop_KhoaHoc.Designer.cs",
+              "RelativeToolTip": "QLLop_KhoaHoc.Designer.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAASwMAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:27:18.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QLLop_KhoaHoc.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLLop_KhoaHoc.cs",
+              "RelativeDocumentMoniker": "QLLop_KhoaHoc.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLLop_KhoaHoc.cs",
+              "RelativeToolTip": "QLLop_KhoaHoc.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAuwHgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:08:32.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QLPhieuDangKy.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLPhieuDangKy.cs",
+              "RelativeDocumentMoniker": "QLPhieuDangKy.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLPhieuDangKy.cs [Design]",
+              "RelativeToolTip": "QLPhieuDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:58:13.972Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChiTietDangKy.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\ChiTietDangKy.cs",
+              "RelativeDocumentMoniker": "ChiTietDangKy.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\ChiTietDangKy.cs",
+              "RelativeToolTip": "ChiTietDangKy.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T11:39:06.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QLLop_KhoaHoc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLLop_KhoaHoc.cs",
+              "RelativeDocumentMoniker": "QLLop_KhoaHoc.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLLop_KhoaHoc.cs [Design]",
+              "RelativeToolTip": "QLLop_KhoaHoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:23:44.955Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TruyCapDuLieu.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\TruyCapDuLieu.cs",
+              "RelativeDocumentMoniker": "TruyCapDuLieu.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\TruyCapDuLieu.cs",
+              "RelativeToolTip": "TruyCapDuLieu.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:15:47.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "XuLyHocVien.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\XuLyHocVien.cs",
+              "RelativeDocumentMoniker": "XuLyHocVien.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\XuLyHocVien.cs",
+              "RelativeToolTip": "XuLyHocVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:54:07.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhieuDangKy.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\PhieuDangKy.cs",
+              "RelativeDocumentMoniker": "PhieuDangKy.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\PhieuDangKy.cs",
+              "RelativeToolTip": "PhieuDangKy.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAywD4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:12:36.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QLPhieuThu.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLPhieuThu.cs",
+              "RelativeDocumentMoniker": "QLPhieuThu.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\QLPhieuThu.cs",
+              "RelativeToolTip": "QLPhieuThu.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAuwGEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T04:16:30.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\TINH\\Desktop\\bom nguyen tu\\DoAnTinHoc\\DoAnTinHoc_2\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAywHQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T03:56:17.715Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
